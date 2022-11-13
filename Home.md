@@ -48,7 +48,9 @@ Variance = [Sum(X - Mean(X))^2] / N - 1
 
 Standard Deviation = SquareRoot( Variance ^ 2)
 
+# Calculating Volatility
 
+Volatility describes changes over a specific period of time, you simply take the standard deviation and multiply that by the square root of the 
 
 
 ## Resources
